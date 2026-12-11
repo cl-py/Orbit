@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "orbit",
+	"version": "${version}",
+	"name": "Orbit",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/orbit/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.orbit.esp.Orbit"
+		],
+		"client": [
+			"com.orbit.esp.client.OrbitClient"
+		]
+	},
+	"mixins": [
+		"orbit.mixins.json",
+		{
+			"config": "orbit.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
