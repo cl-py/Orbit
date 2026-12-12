@@ -17,17 +17,10 @@
 	"entrypoints": {
 		"main": [
 			"com.orbit.esp.Orbit"
-		],
-		"client": [
-			"com.orbit.esp.client.OrbitClient"
 		]
 	},
 	"mixins": [
-		"orbit.mixins.json",
-		{
-			"config": "orbit.client.mixins.json",
-			"environment": "client"
-		}
+		"orbit.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
